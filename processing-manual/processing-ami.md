@@ -43,11 +43,11 @@ AMI in archival collections are accessioned on an item level when a new acquisit
 
 For acquisitions received from 2023 to the present, the AMI inventory will be attached to the acquisition record. Older collections may have a preliminary inventory with bibliographic data attached to the collection record. 
 
-In Archival Processing, description of AMI in archival collections is performed by exporting a spreadsheet of the initial inventory and enhancing it with DACS-compliant descriptive data, including titles, dates, and tracklists. If you encounter incorrect formats during processing, you should correct the record in SPEC. 
+In Archival Processing, description of AMI in archival collections is performed by exporting a spreadsheet of the initial inventory from SPEC and enhancing it with DACS-compliant descriptive data, including titles, dates, and tracklists. If you encounter incorrect formats during processing, you should correct the record in SPEC. 
 
-If you encounter AMI that is not inventoried, or electronic records mistakenly inventoried as AMI, you should revise the record in SPEC. If you are unsure how to revise these records, contact the Associate Manager, Archival Accessioning.
+If you encounter AMI that is not inventoried, or electronic records mistakenly inventoried as AMI, you should revise the record in SPEC. If you are unsure how to revise these records, ask your supervisor.
 
-The inventory the you export and description you create in a spreadsheet will be mapped to the ArchivesSpace bulk import spreadsheet, which you will then import into ASpace. See the section on [Importing an Audio and Moving Image Inventory](#importing-an-ami-inventory-into-archivesspace) into ArchivesSpace for instructions on how to do this.
+The inventory the you export and description you create in the spreadsheet will be mapped to the ArchivesSpace bulk import spreadsheet, which you will then import into ASpace. See the section on [Importing an Audio and Moving Image Inventory](#importing-an-ami-inventory-into-archivesspace) into ArchivesSpace for instructions on how to do this.
 
 ## Moving a SPEC AMI Inventory to the SPEC Collection Record
 Before you begin processing any AMI, your first step is to move the inventory into the acquisition’s associated collection record. To do this follow the steps below:
