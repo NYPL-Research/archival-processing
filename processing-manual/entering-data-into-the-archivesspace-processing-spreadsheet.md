@@ -20,7 +20,7 @@ There are four types of containers: _box_, _tube_, _oversized folder_, and _volu
 
 **Electronic records** will be described as digital objects, which is an instance attached to an archival object. The desription and extent of the electronic records will be in the archival object, while the file name will be in the digital object.  
 
-*Audio and moving image recordings** are described as subcontainers within a top container. All AMI data will be exported from SPEC and mapped to the Bulk Import Spreadsheet.
+**Audio and moving image recordings** are described as subcontainers within a top container. All AMI data will be exported from SPEC and mapped to the Bulk Import Spreadsheet.
 
 
 **Numbering Containers**
