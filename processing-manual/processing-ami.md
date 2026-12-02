@@ -97,36 +97,67 @@ To create an inventory of the AMI for ArchivesSpace you will need to export an i
 
 ![AMI Export Button](../processing-manual/images/44-AMI-export-button.png)
 
-The section below details each field in the SPEC AMI Export and it's corresponding field in the [ASpace AMI Export](/Processing_AMI.md#spec-aspace-ami-export)
+The section below details each field in the SPEC AMI Export and it's corresponding field in the [ASpace Bulk Import Spreadsheet](). All field names are the names in row 4 (ArchivesSpace field code) of the bulk importer. 
 
-#### SPEC AMI Export Fields
+Archival processing management uses a [python script](https://github.com/NYPL-Research/archival-processing-scripts/blob/main/archivesspace/upgrade4/ami-import/spec_ami_bulk_import.py) to map the fields from the SPEC export into the ASpace bulk importer.
 
-| **Field Name** | **CSV Column** | **ASpace Export Column** | **Description** |
+The script automatically populates the following fields (ArchivesSpace field code,):
+- res_uri: _resource record uri_
+- hierarchy: 2
+- level: File
+- type_1: box 
+- type_2: item
+- cont_instance_type: audio, video, or film (based on media format)
+- publish: True
+- restrictions_flag: False
+- portion: whole
+- number: 1
+- type_3: temp_barcode
+
+The script also maps SPEC AMI controlled terms to AMI Preservation's preferred format vocabulary. 
+
+#### SPEC AMI Export to ASpace Bulk Importer Mapping
+
+| **SEPC CSV Column** | **SPEC Field Name** | **Bulk Importer Field**| **Description** |
 | ---------- | ---------- | ----------- | ------------------------------------ |
-| barcode | A | n/a | Barcode of the media object. You can scan the barcode to search for it in the spreadsheet. |
-| ref_ami_id | B | A | AMI Identifer. Unique identifer automatically assigned by SPEC. **This field is required**. |
-| division | C | B | Division Code. The three letter division acronym (i.e. SCL, MUS, MSS). This will be pre-populated. **This field is required**. |
-| ref_collection_id | D | C | Collection ID. The unique identifier assigned by SPEC. This field will be pre-populated. **This field is required**. |
-| id_label_text | E | D | Title. The title of the media. |
-| date | F | E | The date of the recording. This must be formatted according to [DACS 2.4](https://saa-ts-dacs.github.io/dacs/06_part_I/03_chapter_02/04_date.html_I/03_chapter_02/04_date.md). If the item is undated, leave this field blank. |
-| id.classmark | G | F | Classmark. This field is used for unique identifiers assigned by the division. This field is more common in legacy collections. |
-| id.legacy | H | G | Collection-Specific Identifier. A unique identifier assigned by the collection creator or donor. |
-| notes.content | I | H | Scope and Content. Any additional information about the content that is not in the title field should be here. Tracklists will import as block text. You will need to manually change this data into ordered lists. See the ArchivesSpace documentation for instructions on how to do this. If you are working on legacy collections that have data in a general notes field in SPEC, you will need to manually copy this data into this field if you wish to retain it. |
-| format_generic| J | I | AMI Content format. This will always be Sound Recording, Video, or Film. This field is pre-populated. This field will also populate the extent form for each ASpace component as _audio recording_ or _moving image recording_ when the media is imported. |
-| group | K | J | Series. This field is used to arrange inventoried items into topics assigned by the archivist. Items in the same group will import together under a single component title. Assigning consistent group names will help you keep the inventory organized. |
-| sequence | L | K | Sequence. Used to identify sequential media, such as a single interview recorded onto two audio cassettes. |
-| format_d | M | L | The specific format of the original media. This will be SPEC _format\_2_ for film, and SPEC _format\_3_ for sound and video. |
-| notes | N | n/a | This is a general notes field that is sometimes populated in legacy collections. |
-| notes.preservation | O | n/a | [Technical notes](https://nypl.github.io/pres-docs/audioMovingImage/preservation-notes.html) about the media. |
-| dtentered | P | n/a | The date that the media was inventoried in SPEC. |
-| account.entered | Q | n/a | The account name of the person who inventoried the media object. |
-| ux_loc_active_d | R | n/a | The storage location of the media. |
-| name_d_calc | S | n/a | The container where the media is housed. |
-| id_barcode | T | n/a| The barcode of the container housing the media. |
-| manufacturer | U | n/a | The manufacturer of the original media. |
-| generation | V | n/a | Indicates if the media is an original or a copy. |
+| A | _account.entered | n/a | the username of the person who entered inventoried/accessioned the AMI |
+| B | _dtentered | n/a | the date the AMI was inventoried/accessioned in SPEC |
+| C | ref_ami_id | indicator_2 | AMI Identifer. Unique identifer automatically assigned by SPEC.|
+| D | id_barcode | indicator_3 | AMI object barcode |
+| E | id_label_text | title | Recording Title. Only pre-populated in legacy description. |
+| F | id.classmark | n_odd | Classmark. This field is used for unique identifiers assigned by the division. This field is more common in legacy collections. | 
+| G | reference | n/a | SPEC only field |
+| H | reference | n/a | SPEC only field |
+| I | id.legacy | n_odd | Collection-Specific Identifier. A unique identifier assigned by the collection creator or donor. |
+| J | division | n/a | Division Code. The three letter division acronym |
+| K | ref_acq_id | n/a | Unique SPEC acquisition number | 
+| L | ref_collection_id | n/a | Unique SPEC collection number | 
+| M | title | n/a | Collection Title |
+| N | ux_loc_active_d | n/a | location of AMI recording |
+| O | name_d_calc | indicator_1 | media original container indicator (box number) |
+| P | id_barcode | barcode | media original container barcode |
+| Q | format_1 | extent_type | AMI recording format. This will always be Sound Recording, Video, or Film in SPEC, and audio recording, video recording, or film in ASpace |
+| R | format_2 | container_summary | AMI format that designates operational physical distinction |
+| S | format_3 | physical_details | the exact physical format specification of the AMI recording |
+| T | diameter | dimentions | used for dimentations of audio, video, and film reels |
+| U | generation | n/a | used to designate an original or copy | 
+| V | group | n/a | used to group recordings topically (legacy only) |
+| W | sequence | n/a | used to designate multi-part recordings, such as a single interview on multiple cassettes |
+| X | date | expression | The date of the recording. Only pre-populated in legacy description. |
+| Y | notes.content | n_scopecontent | Scope and content note. Only pre-populated in legacy description. |
+| Z | desc.catY | n/a | n/a|
+| AA | cm.trans.type | n/a | n/a |
+| AB | cm.trans.dont | n/a | n/a |
+| AC | cm.de.recY | n/a | If populated with Y, item should not be included in collection | 
+| AD | cm.de.rationale | n/a | appraisal rational |
+| AE | notes | n/a | Legacy general inventory notes |
+| AF | notes.preservation | n/a | notes added by AMI preservation or as part of legacy inventory workflows |
+| AG | manufacturer | n/a | brand of media | 
+| AH | time | n/a | full runtime of media, this is not the timecode of recording |
+| AI - BC | various film and media inspection notes | n/a | these fields are only used by AMI Preservation |
+| BD | migration_status | n/a | digitization status of AMI. |
 
-Follow the steps below to complete this export.
+Follow the steps below to complete your export of the SPEC AMI.
 
 1\. Navigate to the collection record select the collection objects from the _AMI Export_ button on the left
 
@@ -135,8 +166,6 @@ Follow the steps below to complete this export.
 3\. A dialog box will pop up when the export is finished.
 
 ![SPEC file downloaded](../processing-manual/images/47-SPEC-file-downloaded.jpg)
-
-4\. It is recommended that you upload the csv to google drive and open it in google sheets before starting your inventory work. Excel sometimes adds special characters or formatting that can lead to data loss. 
 
 ## Creating An AMI Inventory for ArchivesSpace Import
 After you have exported the inventory spreadsheet, fill in the descriptive metadata directly from the text on the media object. If the object has already been digitized, you should also view the recording in EAVie to verify the accuracy of the description on the physical object. You should complete your inventory with the final collection arrangement in mind. 
@@ -150,16 +179,19 @@ As you processs the AMI, remove any loose papers and documentation found inside 
 Remember that individual AMI components should not be manually created in ASpace, and must always be imported from SPEC. This ensures that AMI identifiers exactly match between SPEC and ASpace, and that metadata in the finding aid is populated in the correct fields. 
 
 ### ArchivesSpace AMI Import Process
-Once you have completed data cleanup on your spreadsheet in Google Sheets, and you feel the data is ready for import into ASpace, send your spreadsheet to your supervisor. The Senior Manager, Archival Processing and Manager, Archival Processing will run a script that maps the SPEC inventory to the ASpace bulk import spreadsheet.
+Once you have completed data cleanup on your spreadsheet, and you feel the data is ready for import into ASpace, send your spreadsheet to your supervisor, who will run a script that maps the SPEC inventory to the ASpace bulk import spreadsheet.
 
 See the [Description of Audio and Moving Image in ASpace](/archival-processing/processing-manual/description-of-ami-in-aspace.md) section of this documentation for information about how to arrange and describe audio and moving image materials after they have been imported into ASpace.
 
-# Housing Media Originals
-At NYPL, a single AMI item is called a Media Original. AMI is stored by format in division-specific media originals boxes to support digitization workflows. Every effort should also be made to keep AMI from a single collection housed together. How AMI is housed will also depend on if it has already been digitized. Work with your supervisor to determine the digitization timeline and housing practices for your collection. 
+## Media Originals Boxes
+At NYPL, a single AMI item is called a Media Original. AMI is stored by format in division-specific media originals boxes to support digitization workflows. Make sure you create the media originals boxes in both SPEC and ASpace before you import your data. The ASpace User Guide has more information about managing Media Originals collections in ArchivesSpace.
+
+## Housing Media Originals
+Every effort should also be made to keep AMI from a single collection housed together. How AMI is housed will also depend on if it has already been digitized. Work with your supervisor to determine the digitization timeline and housing practices for your collection. 
 
 The logistics of housing media originals and shipping it offsite for digitization and longterm storage is managed by Archival Processing Management in consultation with Collection Management and Audio and Moving Image Preservation. 
 
-Below is information on how to properly store audio and moving image items in media originals boxes. Alway make sure that the AMI ID numbers are visible when looking into the box. 
+Below is information on how to properly store AMI items in media originals boxes. Alway make sure that the AMI ID numbers are visible when looking into the box. 
 
 AMI Preservation had created robust AMI [housing guidelines](https://nypl.github.io/ami-preservation/pages/resources/workflow-resources/ami-housing-guidelines.html) to support their digitization workflows. Follow these guidelines when re-housing AMI for permanent storage, and check with your supervisor before finalizing any re-housing decisions.
 
