@@ -47,10 +47,18 @@ In Archival Processing, description of AMI in archival collections is performed 
 
 If you encounter AMI that is not inventoried, or electronic records mistakenly inventoried as AMI, you should revise the record in SPEC. If you are unsure how to revise these records, ask your supervisor.
 
-The inventory the you export and description you create in the spreadsheet will be mapped to the ArchivesSpace bulk import spreadsheet, which you will then import into ASpace. See the section on [Importing an Audio and Moving Image Inventory](#importing-an-ami-inventory-into-archivesspace) into ArchivesSpace for instructions on how to do this.
+The inventory the you export and description you create in the spreadsheet will be mapped to the ArchivesSpace bulk import spreadsheet, which you will then import into ASpace. See the section on [Importing an Audio and Moving Image Inventory](#importing-an-ami-inventory-into-archivesspace) into ArchivesSpace for instructions on how to do this, and the ArchivesSpace User Guide for more details on working with the bulk import spreadsheet.
 
 ## Moving a SPEC AMI Inventory to the SPEC Collection Record
-Before you begin processing any AMI, your first step is to move the inventory into the acquisition’s associated collection record. To do this follow the steps below:
+Before you begin processing any AMI, your first step is to move the inventory into the acquisition’s associated collection record. For newer acqusitions, this step will be completed by the Senior Manager, Archival Processing. However, there are many older collections where the AMI has not yet been associated with the SPEC collection record. 
+
+Please take into accound the following guidelines before moving the AMI into the SPECL Collection record:
+
+- Up to 200 AMI objects can be updated by all users
+- 200-500 AMI objects can be updated by all users, but if the update fails or times out, you must file a ServiceNow ticket
+- 500+ AMI recordings: you must file a servicenow ticket to request to have these updates made
+
+To move AMI into the collection recording follow these steps:
 
 1\. Navigate to the acquisition record and select the inventory icon.
 
