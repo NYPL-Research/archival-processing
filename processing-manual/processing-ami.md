@@ -116,7 +116,7 @@ The script automatically populates the following fields (ArchivesSpace field cod
 
 The script also maps SPEC AMI controlled terms to AMI Preservation's preferred format vocabulary. 
 
-#### SPEC AMI Export to ASpace Bulk Importer Mapping
+## SPEC AMI Export to ASpace Bulk Importer Mapping
 
 | **SEPC CSV Column** | **SPEC Field Name** | **Bulk Importer Field**| **Description** |
 | ---------- | ---------- | ----------- | ------------------------------------ |
@@ -172,18 +172,18 @@ After you have exported the inventory spreadsheet, fill in the descriptive metad
 
 When completing your AMI description, you do not need to complete all fields of your exported SPEC spreadsheet. The purpose of the audio and moving image description in the finding aid is to most accurately describe the content of the media. If the media you are inventorying contains a lot of annotations or notes on the container which have research value, consult with your supervisor about the best way to capture and describe this content. In certain cases, a decision may be made to scan the media. In this case a note will be included in the finding aid indicating how researchers can access this scanned content.
 
-### Papers and Documentation in AMI Containers
+## Papers and Documentation in AMI Containers
 As you processs the AMI, remove any loose papers and documentation found inside a media enclosure, and place these in a folder labeled with the identifier number of the Media Original item. By retaining this information, you will be able to describe the paper and AMI together in the finding aid. It is best to integrate each separated paper into the container list. For some legacy collections where the papers have already been separated and their origin is unclear, you may need to create a file with a title such as, _Separated Papers_, that includes all the separated items. It is best to avoid this unless it is absolutely necessary.
 
 ## Importing An AMI Inventory into ArchivesSpace
 Remember that individual AMI components should not be manually created in ASpace, and must always be imported from SPEC. This ensures that AMI identifiers exactly match between SPEC and ASpace, and that metadata in the finding aid is populated in the correct fields. 
 
-### ArchivesSpace AMI Import Process
+## ArchivesSpace AMI Import Process
 Once you have completed data cleanup on your spreadsheet, and you feel the data is ready for import into ASpace, send your spreadsheet to your supervisor, who will run a script that maps the SPEC inventory to the ASpace bulk import spreadsheet.
 
 See the [Description of Audio and Moving Image in ASpace](/archival-processing/processing-manual/description-of-ami-in-aspace.md) section of this documentation for information about how to arrange and describe audio and moving image materials after they have been imported into ASpace.
 
-## Media Originals Boxes
+# Media Originals Boxes
 At NYPL, a single AMI item is called a Media Original. AMI is stored by format in division-specific media originals boxes to support digitization workflows. Make sure you create the media originals boxes in both SPEC and ASpace before you import your data. The ASpace User Guide has more information about managing Media Originals collections in ArchivesSpace.
 
 ## Housing Media Originals
