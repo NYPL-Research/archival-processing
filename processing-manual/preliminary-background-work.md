@@ -8,12 +8,12 @@ has_children: false
 ---
 # Preliminary Background Work
 {: .no_toc }
-Before processing can begin, you must first complete a [processing proposal](/Processing_Proposal.md) and submit it to your supervisor for approval. The [processing proposal template](https://docs.google.com/document/d/1xhqvV--epavz3_AWj0-AzC7887KnpnYEpMchYS0tbL4/edit?usp=sharing) is a Google Doc in Google Drive. Samples of completed plans can be found in the Acquistion Folders of processed collections. 
+Before processing can begin, youmust first complete a [processing proposal](/Processing_Proposal.md) and submit it to your supervisor for approval. The [processing proposal template](https://docs.google.com/document/d/1xhqvV--epavz3_AWj0-AzC7887KnpnYEpMchYS0tbL4/edit?usp=sharing) is a Google Doc in Google Drive. Samples of completed plans can be found in the Acquistion Folders of processed collections. 
 
-When a new collection is assigned to an archivist, the first step is to gather all the relevant documentation, and to perform some background research on the collection. You should start by viewing the acquisition record in [SPEC](spec/spec.md) and the acquisition folder or dossier in Google Drive. If the collection is an addition or is material separated from an existing collection, you should also review the original finding aid in the [archives portal](http://archives.nypl.org/).
+When starting a new processing project, the first step is to gather all the relevant documentation, and to perform some background research on the collection. You should start by viewing the acquisition record in [SPEC](spec/spec.md) and the acquisition folder or dossier in Google Drive. If the collection is an addition or is material separated from an existing collection, you should also review the original finding aid in the [archives portal](http://archives.nypl.org/).
 
 ## Table of Contents
-{: .no_toc .text-delta }
+{: .no_toc .text-delta } 
 
 - TOC
 {:toc}
@@ -35,7 +35,7 @@ Also, be sure to check the [library catalog](https://www.nypl.org/research/resea
 ## Conducting Additional Background Research
 Before you begin work on your [processing proposal](/Processing_Proposal.md), you should spend some time conducting general background research on the collection’s creators and contributors, as well as the events, locations, institutions, time periods, and organizations that the collection documents. This background information will allow you to better contextualize the collection within the library’s larger holdings, and to gain an understanding of the rationale for the acquisition. During this research you should consider your own background, biases, and positionality, and how they may impact the way in which you arrange and describe the collection. It is important to recognize the limits of your own knowledge, and to never attempt to be the expert or authority on another person’s experience.[^1]
 
-Since we process collections from a variety of research divisions, the archivists in the Archival Processing unit often acquire specialized knowledge through this work, and encounter resources that may be useful to others. We have created a [resource document](https://docs.google.com/spreadsheets/d/1IALH_cfVpQqFGuezhwXk8GIFglJqinsXqw3lRtqp9RQ/edit#gid=0) to collect recommendations for conducting background research and verifying facts. This is a collaborative document that can be updated and edited by all staff in creating archival description. Compiling these research resources in a central place will prevent us from repeating the work that our colleagues have already done in locating reliable and accurate sources. 
+Since we process collections from a variety of research divisions, the archivists in the Archival Processing unit often acquire specialized knowledge through this work, and encounter resources that may be useful to others. We have created a [resource document 🔒](https://docs.google.com/spreadsheets/d/1IALH_cfVpQqFGuezhwXk8GIFglJqinsXqw3lRtqp9RQ/edit#gid=0) to collect recommendations for conducting background research and verifying facts. This is a collaborative document that can be updated and edited by all staff in creating archival description. Compiling these research resources in a central place will prevent us from repeating the work that our colleagues have already done in locating reliable and accurate sources. 
 
 ---
 
