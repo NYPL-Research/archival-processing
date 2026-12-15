@@ -19,7 +19,7 @@ There are many potential ways to organize your notes during your survey, and sin
 
 After you click on the button, a csv file will automatically be generated and saved to your desktop as object_search_export_[SPEC username]_date.
 
-It is just important that your survey notes are orderly so that you are able to understand the full scope of the collection, and notice any patterns that may emerge. 
+It is just as important that your survey notes are orderly so that you are able to understand the full scope of the collection, and notice any patterns that may emerge. 
 
 If the collection came with an inventory by the seller or donor, or if there are accessioning notes present, you should consult these materials during your survey. Note if there are any major discrepancies between the inventory and what you see in the collection, and use this existing documentation to provide a more complete picture of the collection’s scope, content, and arrangement. If the curator, seller, or donor has specifically called attention to certain significant items in the collection, make note of which container holds these materials.
 
