@@ -103,5 +103,5 @@ This most granular level of processing includes description to the subseries lev
 
 [^1]: Christine Weideman, “Accessioning as Processing,” _The American Archivist_ 69, no. 2 (September 1, 2006): 274–83, doi:[10.17723/aarc.69.2.g270566u745j3815](https://meridian.allenpress.com/american-archivist/article/69/2/274/23983/Accessioning-as-Processing).
 
-[^2]: Section 12.3 of the Accessioning Best Practices calls for archivists to “Accession for Access.”
-Archival Accessioning Best Practices, 2024. https://accessioning.gitbook.io/archival-accessioning-best-practices/methods-and-practices/description-and-access#bp12-3.
+[^2]: Section 12.3 of the _Accessioning Best Practices_ calls for archivists to “Accession for Access.”
+_Archival Accessioning Best Practices_, 2024. <https://accessioning.gitbook.io/archival-accessioning-best-practices/methods-and-practices/description-and-access#bp12-3>.
