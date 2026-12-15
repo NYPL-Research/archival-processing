@@ -19,7 +19,7 @@ Archival Processing has also developed a [processing timelines calculator 🔒](
 {:toc}
 
 ## Preliminary Level
-This preliminary level of description is for internal use only. Archival Processing has implimented some accessioning as processing workflows,[^1] but all accessioning information on new acquisitions is currently only recorded in SPEC, which includes minimal container-level description for all received content. The curator records the format types, collection extent, and descriptive information provided by the creator, donor, and/or seller into the collection’s SPEC acquisition record, and the Associate Manager, Archival Accessioning refines and updates this information during accessioning. 
+This preliminary level of description is for internal use only. Archival Processing has implimented some accessioning as processing[^1] and accessioning for access[^2] workflows, but all accessioning information on new acquisitions is currently only recorded in SPEC, which includes minimal container-level description for all received content. The curator records the format types, collection extent, and descriptive information provided by the creator, donor, and/or seller into the collection’s SPEC acquisition record, and the Associate Manager, Archival Accessioning refines and updates this information during accessioning. 
 
 **Arrangement Tasks:** The new acquisition is kept in received order, and rehoused when containers are not archival, are damaged, or will not fit on shelves. Electronic records are physically separated from the collection, inventoried in SPEC, and transferred to Digital Archives for imaging. Donor/seller/creator numbering systems are retained when present. All rehousing and any intervention made by the Associate Manager, Archival Accessioning is noted in SPEC. 
 
@@ -102,3 +102,6 @@ This most granular level of processing includes description to the subseries lev
 ---
 
 [^1]: Christine Weideman, “Accessioning as Processing,” _The American Archivist_ 69, no. 2 (September 1, 2006): 274–83, doi:[10.17723/aarc.69.2.g270566u745j3815](https://meridian.allenpress.com/american-archivist/article/69/2/274/23983/Accessioning-as-Processing).
+
+[^2]: Section 12.3 of the Accessioning Best Practices calls for archivists to “Accession for Access.”
+Archival Accessioning Best Practices, 2024. https://accessioning.gitbook.io/archival-accessioning-best-practices/methods-and-practices/description-and-access#bp12-3.
