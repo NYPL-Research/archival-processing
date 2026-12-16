@@ -50,5 +50,3 @@ It is also important to think beyond this purely legal framework, and consider t
 [^2]: Michelle Caswell and Marika Cifor remind us that “We can no longer operate as if archival users are all detached neutral subjects without a stake in the records they are using,” Michelle Caswell and Marika Cifor, “From Human Rights to Feminist Ethics: Radical Empathy in the Archives,” _Archivaria_, May 6, 2016, 37–38, <https://archivaria.ca/index.php/archivaria/article/view/13557>.
 
 [^3]:  Caswell and Cifor also state that, “In a relationship of caring, we must balance our desire to capture histories that would otherwise be silenced in the archival record with the privacy, desires, and needs of the subjects of our records.” Ibid, 37.
-
-
