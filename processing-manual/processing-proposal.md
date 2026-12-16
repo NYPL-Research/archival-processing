@@ -8,13 +8,13 @@ has_children: false
 ---
 # Processing Proposal
 {: .no_toc }
-Once you have completed your survey and documented your appraisal decisions, you will have enough information about the collection to begin your processing proposal. In the processing proposal you will provide an overview of the collection, an analysis of its current arrangement, a summary of the received content, biographical information about the collection’s creator, and a work plan for how you intend to process and arrange the collection. The proposal is also where you should document preservation concerns, appraisal decisions, and note significant materials that may be of interest to curators. The [proposal template](https://docs.google.com/document/d/1xhqvV--epavz3_AWj0-AzC7887KnpnYEpMchYS0tbL4/edit?usp=sharing) is located in Google Drive, and a breakdown of how to complete each field is listed below. Examples of completed processing proposals can be found in the dossiers of processed collections, and attached to the Trello cards of in-process and processed collections. Even though you will have gathered a significant amount of information by the time you begin drafting your plan, keep in mind that content you may not have seen during the survey may surface during processing. This is common and expected, and thus may alter your intended plan. If this happens, consult with your supervisor about the ways in which your plan will change. If the changes are significant, you may be asked to add an addendum to your proposal. Updates to your initial plan should also be documented in your [Closing Memo](https://nypl-research.github.io/archival-processing/processing-manual/closing-memo/).
+Once you have completed your survey and documented your appraisal decisions, you will have enough information about the collection to begin your processing proposal. In the processing proposal you will provide an overview of the collection, an analysis of its current arrangement, a summary of the received content, biographical information about the collection’s creator, and a work plan for how you intend to process and arrange the collection. The proposal is also where you should document preservation concerns, appraisal decisions, and note significant materials that may be of interest to curators. The [proposal template 🔒](https://docs.google.com/document/d/1xhqvV--epavz3_AWj0-AzC7887KnpnYEpMchYS0tbL4/edit?usp=sharing) is located in Google Drive, and a breakdown of how to complete each field is listed below. Examples of completed processing proposals can be found in the dossiers of processed collections, and attached to the Trello cards of in-process and processed collections. Even though you will have gathered a significant amount of information by the time you begin drafting your plan, keep in mind that content you may not have seen during the survey may surface during processing. This is common and expected, and thus may alter your intended plan. If this happens, consult with your supervisor about the ways in which your plan will change. If the changes are significant, you may be asked to add an addendum to your proposal. Updates to your initial plan should also be documented in your [Closing Memo](https://nypl-research.github.io/archival-processing/processing-manual/closing-memo/).
 
 A brief explanation about how to effectively complete each section of the processing proposal is included below. Links to the relevant [DACS](https://saa-ts-dacs.github.io/) fields are also included. When writing your proposal, delete the instruction text from each field of the template before adding your own information.
 
-Make sure to save your Processing Proposal as a Google Doc, and once it is approved by your supervisor, move the proposal to the collection's acquisition folder. If you are working on a legacy collection without an acquisition folder, add the proposal to the collection dossier, or create one if it does not already exisit. Use the following file naming convention:
+Make sure to save your Processing Proposal as a Google Doc, and once it is approved by your supervisor, move the proposal to the collection's acquisition folder. If you are working on a legacy collection without an acquisition folder, add the proposal to the collection dossier, or create one if it does not already exisit. Use the following file naming convention for your proposal:
 
-[Collection Name] proposal (collection Identifer)
+**[Collection Name] proposal (collection Identifer)**
 
 ## Table of Contents
 {: .no_toc .text-delta }
@@ -25,15 +25,12 @@ Make sure to save your Processing Proposal as a Google Doc, and once it is appro
 # Collection Information
 
 ## Collection Title and Dates  [[DACS 2.3](https://saa-ts-dacs.github.io/dacs/06_part_I/03_chapter_02/03_title.html) and [DACS 2.4](https://saa-ts-dacs.github.io/dacs/06_part_I/03_chapter_02/04_date.html)]
-
 Include a DACS compliant [collection title](https://saa-ts-dacs.github.io/dacs/06_part_I/03_chapter_02/03_title.html) and the full coverage [dates](https://saa-ts-dacs.github.io/dacs/06_part_I/03_chapter_02/04_date.html) of the collection. Sometimes the name given to the collection during the acquisition process will not be DACS compliant and will need to be updated.
 
 ## Name of Creator(s) [[DACS 2.6](https://saa-ts-dacs.github.io/dacs/06_part_I/03_chapter_02/06_name_of_creators.html)]
-
 Provide the name(s) of the collection creator(s). Check the [Library of Congress Name Authority Headings](https://authorities.loc.gov/) to see if the creator has an existing authority file, and format the name in the way it is formatted in the authority record (i.e. [Reed, Lou](https://id.loc.gov/authorities/names/n91053113.html)). If the creator does not have a Library of Congress authority record, you should also check [ULAN](https://www.getty.edu/research/tools/vocabularies/ulan/), [SNAC](https://snaccooperative.org/), and [VIAF](http://viaf.org/). While a collection can have multiple creators or contributors, you may only assign one main entry to a finding aid and catalog record. Other creators must be added as a _creator/contributor_ agent to the finding aid in ASpace, which exports as an added author [[MARC 700](https://www.loc.gov/marc/bibliographic/bd700.html)/[MARC 710](https://www.loc.gov/marc/bibliographic/bd710.html)] in the catalog record. For more information about agents, access points, and how to handle collections without a main entry, see the [Controlled Access Terms]() section of this documentation. 
 
 ## Curatorial Division [[DACS 2.2](https://saa-ts-dacs.github.io/dacs/06_part_I/03_chapter_02/02_name_and_location_of_repository.html)]
-
 Indicate what division the collection you are processing is from. See the section of this documentation about [Archival Processing at NYPL](https://nypl-research.github.io/archival-processing/processing-manual/guiding-principles-to-a-holistic-approach/) for more information about each curatorial division.
 
 ## Acquisition Number
@@ -66,7 +63,7 @@ LHG forms their call numbers with the following covention: AZ YEAR-accession num
 AZ 2025-01
 
 ### Dance Division (DAN)
-Call numbers for Dance collections are created by Archival Processing management after a collection has been accessioned. Call numbers begin either *MGZMD (for papers) or *MGZEB (for photograph collections). Legacy dance call numbers may have an (S) at the beginning but as of 2026 the (S) is no longer used and will be removed from the collections' catalog records and finding aids.
+Call numbers for Dance collections are created by Archival Processing management. Call numbers begin either *MGZMD (for papers) or *MGZEB (for photograph collections). Legacy dance call numbers may have an (S) at the beginning but as of 2026 the (S) is no longer used and will be removed from the collections' catalog records and finding aids.
 
 ### Music Division (MUS)
 Call numbers are assigned by the Music division Assistant Curator and technical services staff. Your supervisor will reach out the the division for the call number. 
@@ -93,7 +90,7 @@ The extent of the physical materials should be expressed in linear feet, with th
 
 The electronic records’ extent should be expressed with the total file size, followed by the number of files (if known) in parenthesis like this: 2.5 terabytes (40,920 computer files).
 
-When collections containing audio and moving image materials are accessioned, the Collection Manager will create a preliminary inventory of sound recordings, video recordings, and films. Include this total in the extent of your processing proposal. The precise formats are not important, but it is important to indicate the quantity of audio recordings, video recordings, and fils so the amount of time you will need to describe and/or inventory the items can be taken into account when you estimate your processing time. If the Collection Manager or Audio and Moving Image Description staff have already inventoried the audio and moving image content, be sure to mention this in your proposal.
+When collections containing audio and moving image materials are accessioned, the Archival Accessioning team will create a preliminary inventory of sound recordings, video recordings, and films. Include this total in the extent of your processing proposal. The precise formats are not important at this phase, but it is important to indicate the quantity of audio recordings, video recordings, and films so the amount of time you will need to describe and/or inventory the items can be taken into account when you estimate your processing timeline. 
 
 ## Final Destination 
 Indicate the location where the collection will be sent for permanent storgage. If the collection will be stored in more than one location, indicate that here. 
