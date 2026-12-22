@@ -12,7 +12,7 @@ ArchivesSpace is an open-source content management system used to manage archiva
 ## ASpace at NYPL **IS** Used For
 **Creating and Managing Finding Aids**
 
-- Archival description of all formats, including Born-Digital and Audio and Moving Image
+- Archival description of all formats, including Born-Digital and Audio and Moving Image Recordings
 
 - [DACS](https://saa-ts-dacs.github.io/) compliant metadata creation
 
@@ -38,7 +38,7 @@ ArchivesSpace is an open-source content management system used to manage archiva
 
 **Archival Accessioning**
 
-Archival accessioning at NYPL is managed in SPEC [SPEC](https://nypl-research.github.io/archival-processing/processing-manual/Accessioning.html)
+Archival accessioning at NYPL is managed in [SPEC](https://nypl-research.github.io/archival-processing/processing-manual/Accessioning.html)
 
 **Managing Locations** 
 
@@ -55,4 +55,4 @@ Processing archivists create catalog records in [WorldCat](https://search.worldc
 
 **Searching Legacy Description**
 
-When NYPL implemented ArchivesSpace for description in 2017, legacy description was not imported. All Pre-2017 archival description was created in other systems and uploaded to the [Archives Portal](https://archives.nypl.org/). While legacy finding aids have been, and continue to be imported into ASpace on an ad-hoc basis, usually as part of the Archival Processing's Description Remediation program, most legacy finding aids are only available on the Archives Portal.
+When NYPL implemented ArchivesSpace for description in 2017, legacy description was not imported. All Pre-2017 archival description was created in other systems and uploaded to the [Archives Portal](https://archives.nypl.org/). While legacy finding aids have been, and continue to be imported into ASpace on an ad-hoc basis, usually as part of the Archival Processing's Description Remediation program, most legacy finding aids are only available on the Archives Portal. 
