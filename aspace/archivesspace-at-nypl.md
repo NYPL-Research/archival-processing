@@ -44,7 +44,6 @@ Archival accessioning at NYPL is managed in [SPEC](https://nypl-research.github.
 
 [Location management](https://nypl-research.github.io/archival-processing/processing-manual/Location_Management.html) at NYPL is maintained in [SPEC](https://sites.google.com/nypl.org/specialcollections/spec)
 
-
 **Circulation and Public Access**
 
 At NYPL, finding aids are published on the [Archives Portal](https://archives.nypl.org/) by Archival Processing management and Archives Portal administrators. Finding aids are published by exporting EAD from ASpace and uploading it to the portal. All uploads and revisions to the portal are also tracked and versioned in a system maintained and managed by Archival Processing.
