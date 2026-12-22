@@ -9,7 +9,7 @@ has_children: false
 # ArchivesSpace at NYPL
 ArchivesSpace is an open-source content management system used to manage archival description and archival metadata. While ASpace has functionality that includes accessioning, collections management, digital object management, and public access, at NYPL we only use ArchivesSpace for description. Below is an explanation of what ArchivesSpace is and is not used for at NYPL. 
 
-# ASpace at NYPL **IS** Used For
+## ASpace at NYPL **IS** Used For
 **Creating and Managing Finding Aids**
 
 - Archival description of all formats, including Born-Digital and Audio and Moving Image Recordings
@@ -34,7 +34,7 @@ ArchivesSpace is an open-source content management system used to manage archiva
 
 - Attach containers to collections
 
-# ASpace at NYPL is **NOT** Used For:
+## ASpace at NYPL is **NOT** Used For:
 **Archival Accessioning**
 
 Archival accessioning at NYPL is managed in [SPEC](https://nypl-research.github.io/archival-processing/processing-manual/Accessioning.html)
@@ -55,15 +55,15 @@ Processing archivists create catalog records in [WorldCat](https://search.worldc
 
 When NYPL implemented ArchivesSpace for description in 2017, legacy description was not imported. All Pre-2017 archival description was created in other systems and uploaded to the [Archives Portal](https://archives.nypl.org/). While legacy finding aids have been, and continue to be imported into ASpace on an ad-hoc basis, usually as part of the Archival Processing's Description Remediation program, most legacy finding aids are only available on the Archives Portal. 
 
-# ASpace Features We Are Using
-Managing [User Account and Permissions](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/890011725/Managing+User+Accounts+and+User+Permissions)
-Managing [Repositories](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/890339516/Managing+Repositories)
-Managing [Resources](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/890142825/Managing+Resources)
-Managing [Containers](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/889946176/Managing+Containers+in+ArchivesSpace)
-[Importing Data](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/890339531/Importing+and+Exporting+Data) - AMI inventories, processing spreadsheet, legacy EAD
-[Exporting Data](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/890339531/Importing+and+Exporting+Data) - MARC XML, EAD, PDF
-Managing [Controlled Values](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/890208293/Managing+Controlled+Value+Lists)
-Managing [Subjects](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/890339535/Managing+Subjects) and [Agents](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/1993441340/Managing+Agents+as+of+v3.0)
-Generating metrics [(MySQL database)](https://archivesspace.github.io/tech-docs/customization/reports.html)
-Creating unique identifiers [(archival objects)](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/894107902/Resource+Records+Archival+Objects)
+## ASpace Features We Are Using
+- Managing [User Account and Permissions](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/890011725/Managing+User+Accounts+and+User+Permissions)
+- Managing [Repositories](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/890339516/Managing+Repositories)
+- Managing [Resources](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/890142825/Managing+Resources)
+- Managing [Containers](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/889946176/Managing+Containers+in+ArchivesSpace)
+- [Importing Data](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/890339531/Importing+and+Exporting+Data) - AMI inventories, processing spreadsheet, legacy EAD
+- [Exporting Data](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/890339531/Importing+and+Exporting+Data) - MARC XML, EAD, PDF
+- Managing [Controlled Values](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/890208293/Managing+Controlled+Value+Lists)
+- Managing [Subjects](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/890339535/Managing+Subjects) and [Agents](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/1993441340/Managing+Agents+as+of+v3.0)
+- Generating metrics [(MySQL database)](https://archivesspace.github.io/tech-docs/customization/reports.html)
+- Creating unique identifiers [(archival objects)](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/894107902/Resource+Records+Archival+Objects)
 
